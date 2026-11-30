@@ -1,0 +1,10 @@
+{
+  "device": "cpu",
+  "parameters": 336022,
+  "vocabulary_size": 1814,
+  "training_steps": 10899,
+  "training_seconds": 60.002235125,
+  "initial_loss": 7.675610542297363,
+  "final_loss": 0.08854171633720398,
+  "random_seed": 42
+}

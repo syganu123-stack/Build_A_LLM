@@ -1,0 +1,18 @@
+{
+  "dataset": "OpenAssistant/oasst1",
+  "split": "train",
+  "sources": [
+    {
+      "question_id": "6ab24d72-0181-4594-a9cd-deaf170242fb",
+      "answer_id": "c8e83833-ecbc-44fe-b6db-735228c25a1c"
+    },
+    {
+      "question_id": "91a934ba-cfb8-4ca9-84d0-232b43ad13ab",
+      "answer_id": "e8ca4e06-a584-4001-8594-5f633e06fa91"
+    },
+    {
+      "question_id": "7cce4047-8f87-42c4-9d75-a590c02be5b1",
+      "answer_id": "19cb94ab-d6ab-4dbd-b408-70ffbd9b595c"
+    }
+  ]
+}

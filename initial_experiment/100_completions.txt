@@ -1,0 +1,500 @@
+Completion 1
+Prompt:  Vietnamese. If you have any questions about
+Generated:  your employee health policy, please contact your area inspector or contact the Health Department at 703-246-2444, TTY 703-591-6435. |2-301.15||Corrected During Inspection Two food employees were observed
+------------------------------------------------------------
+
+Completion 2
+Prompt: outs and resource information to be used by
+Generated:  the person-in-charge to develop a complete employee health policy.| A complete employee health policy must have the following elements: 1) Employee training on foodborne illness, particularly symptoms of illness and prevention of the Big Five illnesses (see "The Big Five
+------------------------------------------------------------
+
+Completion 3
+Prompt:  Wisconsin-Stevens Point, ranked fifth,
+Generated:  took the team title with 23 points. Augustana finished second with 55 points while Wisconsin-Whitewater, the seventh ranked team in regional poll, placed third with 88 points. Olivet Nazarene took fourth (138), Truman State was
+------------------------------------------------------------
+
+Completion 4
+Prompt:  in ONLY a designated handsink. |
+Generated: 3-301.11(B)||Corrected During Inspection Critical A food employee was observed handling the following ready-to-eat food using their bare hands: bean sprouts and spring rolls.| Except when washing fruits and vegetables, food employees may not contact ready-to
+------------------------------------------------------------
+
+Completion 5
+Prompt:  Cancer Death People who follow the diet and
+Generated:  lifestyle recommendations laid out by the WCRF and the AICR have a 20 percent reduced risk of dying from cancer. UCSF Launches Social Networking Site for Patients and Families with Hereditary Cancers For Immediate Release May 14,
+------------------------------------------------------------
+
+Completion 6
+Prompt:  media textiles will be featured in the L
+Generated: atcham Gallery Annual Juried Exhibition this year. Selected by the jurors Katerina Atanassova, curator at the McMichael Canadian Art Collection in Kleinburg, Laura Millard, artist and professor at OCAD University in Toronto and Sean
+------------------------------------------------------------
+
+Completion 7
+Prompt:  recalls have been issued through the exchange industry
+Generated: wide since its September 2009 launch. For recalls that went through the RRE at Publix, Roberson observed “the absolute excellence in the information that was communicated,” including product GTINs (global trade identification numbers), the reason for the
+------------------------------------------------------------
+
+Completion 8
+Prompt:  would love to use it in classroom presentations
+Generated: , from the BioVisions site, if that is acceptable." I sat here, for two months, waiting for that to happen, anything to happen, and it didnt. Two months, on your own terms, you could have written a similar post
+------------------------------------------------------------
+
+Completion 9
+Prompt:  body,... An ongoing series highlighting complementary therapies
+Generated: , adapted from The Complete Guide to Complementary, your own volition, or it would have been done *before* Harvard had to take action. And, your behavior before this, regarding this issue, is not indicative of someone who made an innocent
+------------------------------------------------------------
+
+Completion 10
+Prompt:  2012| |Number of critical
+Generated:  violations:||3| |Number of non-critical violations:||3| Definition of critical and non critical violations |Code||Observation / Corrective Action| |2-201.11(A)(1)-(5)|| Critical Repeat Upon discussion with the person
+------------------------------------------------------------
+
+Completion 11
+Prompt:  The Oncotype DX® Prostate
+Generated:  Cancer Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of Liver Cancer in Hepatitis C People infected with chronic hepatitis C are less likely to develop liver cancer if they are taking statins. Radioimmunotherapy (RIT)
+------------------------------------------------------------
+
+Completion 12
+Prompt:  3-501.19 to limit
+Generated:  bacteria growth. |3-305.11(A)(3)|| Food stored on the floor and/or food stored less than 6 inches off the floor: in the freezer. | Food shall be protected from contamination by storing the food at least 6
+------------------------------------------------------------
+
+Completion 13
+Prompt:  temperature at or under 41F.|
+Generated:  Potentially hazardous foods (time/temperature control for safety food) shall be held cold at a temperature of 41°F or below unless the permit holder is using "time as public health control" as specified under 3-501.19 to limit
+------------------------------------------------------------
+
+Completion 14
+Prompt:  more than 1,000 have not
+Generated:  yet joined,” Roberson said. “We need to have the entire food industry collaborating on the Rapid Recall Exchange.” Last year, of the 300 recalls Publix experienced, fewer than 50 went through the RRE, he said, adding that
+------------------------------------------------------------
+
+Completion 15
+Prompt:  CCIW "Runner of the Week
+Generated: " after his fourth place finish at the Brissman-Lundeen Invitational in Rock Island, Illinois on September 24.| Augustana senior Matt Bowman (Geneva HS, Elburn, Ill.) was selected as the “Runner of the Week”
+------------------------------------------------------------
+
+Completion 16
+Prompt:  are Caregivers? Caregivers
+Generated:  are individuals who provide care to chronically... Chemotherapy for Older Patients: What You Should Know About the Risk of Infection As you may already know, chemotherapy works by attacking the rapidly dividing cells it finds in the body,... An ongoing series highlighting complementary therapies
+------------------------------------------------------------
+
+Completion 17
+Prompt:  that presentation on Google Video.I dont know
+Generated:  what he is talking about with that last part, but the first part sounds similar to DIs claims post-Dover ("WE HAD NOTHING TO DO WITH DOVER!"). Maybe Luskin is telling the truth. Maybe this was a magic non-science
+------------------------------------------------------------
+
+Completion 18
+Prompt:  headquarters, which in turn share the information
+Generated:  with individual stores. The exchange's retail membership represents 85% of U.S. grocery volume — including 21 of the 24 largest supermarket chains based in the United States — but it still lacks key suppliers, especially in the “critical mass”
+------------------------------------------------------------
+
+Completion 19
+Prompt:  after his fourth place finish at the Br
+Generated: issman-Lundeen Invitational in Rock Island, Illinois on September 24.| Augustana senior Matt Bowman (Geneva HS, Elburn, Ill.) was selected as the “Runner of the Week” in the College Conference of Illinois & Wisconsin.
+------------------------------------------------------------
+
+Completion 20
+Prompt:  work. One of the coolest things about
+Generated:  the Latcham gallery, is that it is right beside the sally ann in Stouville. A one stop shop for any artist!"). Maybe this was telling the. at Publix, Roberson observed “the absolute excellence in a designated
+------------------------------------------------------------
+
+Completion 21
+Prompt:  sally ann in Stouville.
+Generated:  A one stop shop for any." and lifestyle recommendations laid out by the WCRF and the AICR have a 20 percent reduced risk of dying from cancer. UCSF Launches Social Networking Site for Patients and Families with Hereditary C
+------------------------------------------------------------
+
+Completion 22
+Prompt: .com-- PBS/NOVA online - Intelligent
+Generated:  Design on trial: ...to my knowledge, Discovery Institute has neither authorized nor received nor is making use of any presentation that used that animation. We have had nothing to do with creating or selling a DVD of that animation, nor do we have anything to
+------------------------------------------------------------
+
+Completion 23
+Prompt:  health control" as specified under 3
+Generated: -501.19 to limit bacteria growth. |3-305.11(A)(3)|| Food stored on the floor and/or food stored less than 6 inches off the floor: in the freezer. | Food shall be protected from contamination by storing
+------------------------------------------------------------
+
+Completion 24
+Prompt:  Radioimmunotherapy (RIT)
+Generated:  is a type of targeted therapy that delivers radiation directly to cancer cells.... Urinary Incontinence Overview The urinary tract includes the kidneys, the kidneys, the ureters, the bladder, and the urethra. The kidneys... Advanced Directives Living W
+------------------------------------------------------------
+
+Completion 25
+Prompt:  wouldn’t you agree? ORLANDO
+Generated: , Fla. — While the Rapid Recall Exchange, the 2-year-old industry recall portal, has signed up more than 600 manufacturer and retailer subscribers, it still lacks the “critical mass” of suppliers that would make it a primary source of recall
+------------------------------------------------------------
+
+Completion 26
+Prompt:  also be able to see the upcycled
+Generated:  creations of Lisa Brunetta. From popcan earrings to oil paintings of beach scenes, you may not need to head anywhere else. Hit us first, if you still need to pick up a brochure. Upcoming Workshops @ Jill Price Studios Online I am offering
+------------------------------------------------------------
+
+Completion 27
+Prompt: . |3-305.11(A
+Generated: )(3)|| Food stored on the floor and/or food stored less than 6 inches off the floor: in the freezer. | Food shall be protected from contamination by storing the food at least 6 inches off the floor on approved shelving units or d
+------------------------------------------------------------
+
+Completion 28
+Prompt:  creations of Lisa Brunetta. From pop
+Generated: can earrings to oil paintings of beach scenes, you may not need to head anywhere else. Hit us first, if you still need to pick up a brochure. Upcoming Workshops @ Jill Price Studios Online I am offering a new series of workshops out of Gallery
+------------------------------------------------------------
+
+Completion 29
+Prompt:  with a £3.2m marketing
+Generated:  budget in 2012 and is targeting 2,000 tonnes in volume sales – equivalent to about £10m – in the first year. If they reached this volume of sales, the new Philadelphia with Cadbury would have the same market value as
+------------------------------------------------------------
+
+Completion 30
+Prompt: , produce, deli and bakery,” said
+Generated:  Walsh, who participated in a green can, which-step immunotherapy approach has shown clinically beneficial responses in patients with advanced ovarian cancer. Following Lifestyle Recommendations Reduces Risk of Cancer Death People who follow the diet and lifestyle recommendations laid out by the WCRF
+------------------------------------------------------------
+
+Completion 31
+Prompt:  with times of 25:00 and
+Generated:  25:10, respectively. Earlier this year, Bowman finished second overall at the Western Illinois Invitational in a time of 26:11 leading the Vikings to a team victory over a field that included Western Illinois, a Division I school. The next
+------------------------------------------------------------
+
+Completion 32
+Prompt:  to Fruits and Vegetables (Running Press
+Generated: , 2011;... Annual meeting brings together cancer experts from around the world. Kari Bohlke, ScD The 2011 Annual... Bone Fractures in Breast Cancer Patients More Frequent with Femara than with Tamoxifen Researchers affiliated
+------------------------------------------------------------
+
+Completion 33
+Prompt:  development for the Grocery Manufacturers Association, Washington
+Generated: , who also participated in the U Connect Live session. In an April letter posted on www.rapidrecallexchange.org, Kroger asked all of its suppliers to subscribe to the exchange by July 1. Michael Roberson, director of corporate
+------------------------------------------------------------
+
+Completion 34
+Prompt:  the Big Five illnesses (see "The
+Generated:  Big Five Foodborne Illnesses Information Sheet" handout); and 2) Documentation that employees have been instructed of their responsibility to report symptoms of, diagnosis of or exposure to foodborne illness to management (see "Employee Health Agreement" handout
+------------------------------------------------------------
+
+Completion 35
+Prompt:  Share your expertise - Post in our forums
+Generated:  - Send private messages - Join interest groups - Be a community leader - Track your mood - Upload photos |Facility Type:||Full Service Restaurant| |Inspection date:||March 27, 2012| |Number of critical violations:||3
+------------------------------------------------------------
+
+Completion 36
+Prompt:  foods (time/temperature control for safety
+Generated:  food) shall be held cold at a temperature of 41°F or below unless the permit holder is using "time as public health control" as specified under 3-501.19 to limit bacteria growth. |3-305.11(A)(
+------------------------------------------------------------
+
+Completion 37
+Prompt: ing facility. If your city doesn’t
+Generated:  do this yet, tell them it’s a great idea and they could be as cool and cutting edge as Oakland. - Put in one or two recycling cans for glass, plastic, cardboard, paper, aluminum, etc. - Put out a FREE ST
+------------------------------------------------------------
+
+Completion 38
+Prompt:  for six months, then start filling the
+Generated:  second bin in the meantime. - Put in a green can, which is what Oakland uses to collect milk cartons, pizza boxes, yard trimmings, and all food to send it to the municipal composting facility. If your city doesn’t do
+------------------------------------------------------------
+
+Completion 39
+Prompt:  University in Toronto and Sean McQuay
+Generated: , artist and professor at Durham College in Oshawa, I feel extremely honoured. Giving a juror's talk next Wednesday, I hope to speak with them directly and get some immediate feedback to my work. One of the coolest things about the Latch
+------------------------------------------------------------
+
+Completion 40
+Prompt: Visions site, if that is acceptable
+Generated: ." I sat here, for two months, waiting for that to happen, deli and fifth (traditional), Korean, Spanish, Thai, and Vietnamese. If you have any questions about your employee health policy, please contact your area inspector or contact the Health
+------------------------------------------------------------
+
+Completion 41
+Prompt: , took the team title with 23
+Generated:  points. Augustana finished second with 55 points while Wisconsin-Whitewater, the seventh ranked team in regional poll, placed third with 88 points. Olivet Nazarene took fourth (138), Truman State was fifth (150) and Greenville placed
+------------------------------------------------------------
+
+Completion 42
+Prompt:  to yesterdays. I would
+Generated:  have given you the benefit of the doubt-- maybe you didnt know the credits werent visible to the audience, and I wouldnt have said a word beyond this, as its Harvards problem, not mine. This would have been a funny joke to
+------------------------------------------------------------
+
+Completion 43
+Prompt:  know the credits werent visible to the
+Generated:  audience, and I wouldnt have said a word beyond this, as its Harvards problem, not mine. This would have been a funny joke to those of us involved in dealing with you people, but it would have been a PR non-issue
+------------------------------------------------------------
+
+Completion 44
+Prompt: HA GENE!!" Marlena Death
+Generated: -Stares out of it. And "newfound" feelings. Please. If only. STEFANO!! STEFANO, STEFANO, STEFANO, STEFANO!!!! :cheer: |Spoilers for the Week of February
+------------------------------------------------------------
+
+Completion 45
+Prompt: ) and Greenville placed sixth (263).
+Generated:  Mc quality assurance Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of Liver Cancer in Hepatitis C People infected with chronic hepatitis C are less likely to develop liver cancer if they are taking statins. Radioimmunotherapy (R
+------------------------------------------------------------
+
+Completion 46
+Prompt:  have been using that animation in my paid
+Generated:  presentations. I wont use it again. I really do like 'Inner Life', though, and would love to use it in classroom presentations, from the BioVisions site, if that is acceptable." I sat here, for two months, waiting for
+------------------------------------------------------------
+
+Completion 47
+Prompt: , Lawrenceville, N.J., which
+Generated:  will be issuing a new version of the exchange, 2.3, in August. September 28, 2010 2010 Season - Bowman pulls down CCIW honor |Matt Bowman was named CCIW "Runner of the Week
+------------------------------------------------------------
+
+Completion 48
+Prompt:  as a snack.” You must be a
+Generated:  registered member to view this page.| If you are already a member, sign in now. To register for your own account, sign up now. Signing up will REMOVE MOST OF THE ANNOYING ADS from your screen. CLICK HERE TO CREATE YOUR
+------------------------------------------------------------
+
+Completion 49
+Prompt: ays. I would have given you the
+Generated:  benefit of the doubt-- maybe you didnt know the credits werent visible to the audience, and I wouldnt have said a word beyond this, as its Harvards problem, not mine. This would have been a funny joke to those of us involved
+------------------------------------------------------------
+
+Completion 50
+Prompt:  Island, Illinois on September 24.|
+Generated:  Augustana senior Matt Bowman (Geneva HS, Elburn, Ill.) was selected as the “Runner of the Week” in the College Conference of Illinois & Wisconsin. Bowman’s strong performance helped the Vikings finish second at the Brissman-Lund
+------------------------------------------------------------
+
+Completion 51
+Prompt: 9 Oncology Conference here. Free the C
+Generated: ans! Working Together to Reduce Waste In the RRE at the U Connect Live conference here earlier this month. Major food distributors in the exchange, including Kroger, Wegmans and Wakefern, have recently sent letters to their vendors explaining that the only
+------------------------------------------------------------
+
+Completion 52
+Prompt: borne illness to management (see "Employee
+Generated:  Health Agreement" handout); and 3) A management plan to restrict or exclude employees, as applicable, who have symptoms, diagnosis or exposure to foodborne illness (see "Employee Illness Decision Guide for PIC/CFM" handout).
+------------------------------------------------------------
+
+Completion 53
+Prompt: , including Kroger, Wegmans and
+Generated:  Wakefern, have recently sent letters to their vendors explaining that the only way they will accept recall information is via the RRE, noted Brian Lynch, senior director of business and industry development for the Grocery Manufacturers Association, Washington, who also participated in the
+------------------------------------------------------------
+
+Completion 54
+Prompt:  at the Brissman-Lundeen
+Generated:  Invitational on September 24 – will have a weekend off before they head to Waverly, Iowa to run at the Wartburg Invite on Saturday, October 9. Bowman, the son of Gary Bowman of Geneva, Illinois and Linda Bowman of El
+------------------------------------------------------------
+
+Completion 55
+Prompt:  Its weird. So what with this frantic
+Generated:  running? Is the inability to say "I was wrong" a pathological feature of Creationists? Or are you hiding something? Or is it both? Or is it more? And now we get Casey weighing in on the issue, according to cre8
+------------------------------------------------------------
+
+Completion 56
+Prompt: , “nine times out of 10
+Generated:  we're going back to trading partners and seeking out additional information.” Publix has been proactive in urging manufacturers to join the exchange, Roberson said. In addition, Publix has expanded its supplier scorecard to monitor and rank suppliers on whether they leverage the
+------------------------------------------------------------
+
+Completion 57
+Prompt:  was selected as the “Runner of the
+Generated:  Week” in the College Conference of Illinois & Wisconsin. Bowman’s strong performance helped the Vikings finish second at the Brissman-Lundeen Invitational at Augustana College in Rock Island, Illinois on Saturday, September 24. It was an impressive second
+------------------------------------------------------------
+
+Completion 58
+Prompt:  shouldnt have been using that animation in
+Generated:  my paid presentations. I wont use it again. I really do like 'Inner Life', though, and would love to use it in classroom presentations, from the BioVisions site, if that is acceptable." I sat here, for two months,
+------------------------------------------------------------
+
+Completion 59
+Prompt:  received nor is making use of any presentation
+Generated:  that used that animation. We have had nothing to do with creating or selling a DVD of that animation, nor do we have anything to do with placing that presentation on Google Video.I dont know what he is talking about with that last part, but the
+------------------------------------------------------------
+
+Completion 60
+Prompt:  Recall Exchange, the 2-year-old
+Generated:  industry recall portal, has signed up more than 600 manufacturer and retailer subscribers, it still lacks the “critical mass” of suppliers that would make it a primary source of recall information, according to trade association officials and retailers. Manufacturers use the exchange to
+------------------------------------------------------------
+
+Completion 61
+Prompt:  this volume of sales, the new Philadelphia
+Generated:  with Cadbury would have the same market value as Garlic & Herb, currently the biggest-selling flavour in the Philadelphia portfolio. Kraft already offers chocolate variants of Philadelphia in Italy and Germany, using Milka chocolate and targeting the breakfast occasion. In Germany, Philadelphia
+------------------------------------------------------------
+
+Completion 62
+Prompt: ent visible to the audience, and I
+Generated:  wouldnt have said a word beyond this, as its Harvards problem, not mine. This would have been a funny joke to those of us involved in dealing with you people, but it would have been a PR non-issue for you. But
+------------------------------------------------------------
+
+Completion 63
+Prompt:  trade association officials and retailers. Manufacturers use
+Generated:  the exchange to communicate timely and accurate product recall and withdrawal notifications to retailer and wholesaler headquarters, which in turn share the information with individual stores. The exchange's retail membership represents 85% of U.S. grocery volume — including 21 of the
+------------------------------------------------------------
+
+Completion 64
+Prompt:  up more than 600 manufacturer and retailer
+Generated:  subscribers, it still lacks the “critical mass” of suppliers that would make it a primary source of recall information, according to trade association officials and retailers. Manufacturers use the exchange to communicate timely and accurate product recall and withdrawal notifications to retailer and wholesaler
+------------------------------------------------------------
+
+Completion 65
+Prompt: : bean sprouts and spring rolls.| Except
+Generated:  when washing fruits and vegetables, food employees may not contact ready-to-eat foods using their bare hands. Employees shall use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves to handle all ready-to-eat foods.
+------------------------------------------------------------
+
+Completion 66
+Prompt:  ready-to-eat food using their bare
+Generated:  hands: bean sprouts and spring rolls.| Except when washing fruits and vegetables, food employees may not contact ready-to-eat foods using their bare hands. Employees shall use suitable utensils such as deli tissue, spatulas, tongs, or clean disposable gloves
+------------------------------------------------------------
+
+Completion 67
+Prompt: at foods. |5-205.
+Generated: 11(A)||Corrected During Inspection Repeat The handwashing facility located in the kitchen is blocked by a rolling cart with meat slicer, preventing access by employees for easy handwashing.| A handwashing sink shall be maintained so that it is accessible at all
+------------------------------------------------------------
+
+Completion 68
+Prompt:  who participated in a session on the R
+Generated: RE at the U Connect Live conference here earlier this month. Major food distributors in the exchange, including Kroger, Wegmans and Wakefern, have recently sent letters to their vendors explaining that the only way they will accept. In the RRE at
+------------------------------------------------------------
+
+Completion 69
+Prompt:  why can’t the cans share driveway space
+Generated: ? The Zero Waste Movement has come to the Bay Area and it calls for a new use for these eight cages. Here are,” said by combining it to the required to be in place at the food establishment. At the time of this inspection will help
+------------------------------------------------------------
+
+Completion 70
+Prompt:  monitor and rank suppliers on whether they leverage
+Generated:  the RRE. The RRE was created by FMI and GS1 US, Lawrenceville, N.J., which will be issuing a new version of the exchange, 2.3, in August. September 28, 2010 201
+------------------------------------------------------------
+
+Completion 71
+Prompt:  If youve set yourself on fire, do
+Generated:  not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step immunotherapy approach has shown clinically beneficial responses in patients with advanced ovarian cancer. Following Lifestyle Recommendations Reduces Risk of Cancer
+------------------------------------------------------------
+
+Completion 72
+Prompt:  state of Illinois. Augustana, which
+Generated:  has only lost to two NCAA Division III schools this year –North Central at the Illinois Intercollegiate meet on September 17 and this past week to Wisconsin-Stevens Point at the Brissman-Lundeen Invitational on September 24 – will
+------------------------------------------------------------
+
+Completion 73
+Prompt:  Gary Bowman of Geneva, Illinois and Linda
+Generated:  Bowman of Elburn, Illinois, is an art history major. Kraft Foods has taken the Cadbury chocolate brand in a new direction, by combining it with cheese for the first time. The company is bringing together two of its brands and launching Philadelphia with
+------------------------------------------------------------
+
+Completion 74
+Prompt:  Annual Juried Exhibition this year. Selected
+Generated:  by the jurors Katerina Atanassova, curator at the McMichael Canadian Art Collection in Kleinburg, Laura Millard, artist and professor at Durham College in Oshawa, I feel extremely honoured. Giving a juror's talk next
+------------------------------------------------------------
+
+Completion 75
+Prompt:  to oil paintings of beach scenes, you
+Generated:  may not need to head anywhere else. Hit us first, if you still need to pick up a brochure. Upcoming Workshops @ Jill Price Studios Online I am offering a new series of workshops out of Gallery 111 starting this May. Web Savvy seminars
+------------------------------------------------------------
+
+Completion 76
+Prompt:  use of any presentation that used that animation
+Generated: . We have had nothing to do with creating or selling a DVD of that animation, nor do we have anything to do with placing that presentation on Google Video.I dont know what he is talking about with that last part, but the first part sounds similar
+------------------------------------------------------------
+
+Completion 77
+Prompt: , the ureters, the bladder,
+Generated:  and the urethra. The kidneys... Advanced Directives Living Wills Every competent adult has, in most cases, the freedom to accept or refuse medical treatment.... Caregivers What is Caregiving and Who are Caregivers? Caregivers
+------------------------------------------------------------
+
+Completion 78
+Prompt: , STEFANO, STEFANO
+Generated: !!!! :cheer: |Spoilers for the Week of February 11th · DAYS: News, Spoilers & Discussion| *sigh* Fundamentalist community, let me pass on some advice to you I learned from the atheistic community:
+------------------------------------------------------------
+
+Completion 79
+Prompt:  Help Guide Prostate Cancer Treatment The On
+Generated: cotype DX® Prostate Cancer Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of Liver Cancer in Hepatitis C People infected with chronic hepatitis C are less likely to develop liver cancer if they are taking statins. Radioim
+------------------------------------------------------------
+
+Completion 80
+Prompt:  handwashing sink shall be maintained so that
+Generated:  it is accessible at all times for employee use. |3-501.16(A)(2)(a)||Corrected During Inspection Critical The following food item(s) were observed cold holding at improper temperatures using a calibrated food temperature measuring device: bean spr
+------------------------------------------------------------
+
+Completion 81
+Prompt:  participated in the U Connect Live session.
+Generated:  In an April letter posted on www.rapidrecallexchange.org, Kroger asked all of its suppliers to subscribe to the exchange by July 1. Michael Roberson, director of corporate quality assurance for Publix Super Markets, Lakeland,
+------------------------------------------------------------
+
+Completion 82
+Prompt:  that it is right beside the sally
+Generated:  ann in Stouville. A one stop shop for any artist!"). Maybe this, as its Point won the following languages: 27 - Sat. June 1, 2013 Opening reception Sat. Apr. 27 1-3
+------------------------------------------------------------
+
+Completion 83
+Prompt:  lacks key suppliers, especially in the fresh
+Generated:  food sectors, said Pat Walsh, senior vice president, industry relations, education and research for Food Marketing Institute, Arlington, Va. “We have good penetration [among manufacturers] on the dry grocery side — though it needs to be better — and need
+------------------------------------------------------------
+
+Completion 84
+Prompt:  If your city doesn’t do this yet
+Generated: , tell them it’s a great idea and they could be as cool and cutting edge as Oakland. - Put in one or two recycling cans for glass, plastic, cardboard, paper, aluminum, etc. - Put out a FREE STUFF box for
+------------------------------------------------------------
+
+Completion 85
+Prompt: 's retail membership represents 85% of
+Generated:  U.S. grocery volume — including 21 of the 24 largest supermarket chains based in the United States — but it still lacks key suppliers, especially in the fresh food sectors, said Pat Walsh, senior vice president, industry relations, education and research
+------------------------------------------------------------
+
+Completion 86
+Prompt:  Cadbury chocolate brand in a new direction
+Generated: , by combining it with cheese for the first time. The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do
+------------------------------------------------------------
+
+Completion 87
+Prompt:  experience is now completed and posted on Vimeo
+Generated: . Watch parts 1 - 3 to get the full effect. Rural Transitions: Team Selected Latcham Annual Juried Exhibition Sat. Apr.27 - Sat. June 1, 2013 Opening reception Sat. Apr. 27
+------------------------------------------------------------
+
+Completion 88
+Prompt:  you didnt know the credits werent visible
+Generated:  to the audience, and I wouldnt have said a word beyond this, as its Harvards problem, not mine. This would have been a funny joke to those of us involved in dealing with you people, but it would have been a PR non
+------------------------------------------------------------
+
+Completion 89
+Prompt: , September 24. It was an
+Generated:  impressive second place finish for head coach Paul Olsen’s crew as they beat four nationally ranked teams. Augustana, ranked sixth in the latest U.S. Track & Field/Cross Country Coaches Association Division III Mideast Regional poll, was one of three
+------------------------------------------------------------
+
+Completion 90
+Prompt:  Invitational in Rock Island, Illinois on September
+Generated:  24.| Augustana senior Matt Bowman (Geneva HS, Elburn, Ill.) was selected as the “Runner of the Week” in the College Conference of Illinois & Wisconsin. Bowman’s strong performance helped theina At the Vikings had ten runners
+------------------------------------------------------------
+
+Completion 91
+Prompt: . - Install a bicycle rack or locked
+Generated:  bicycle cage. - With the leftover space, put in a container garden and a bench where neighbors can gather and chat. A much more pleasant alternative to the garbage can jailhouse ambiance, wouldn’t you agree? ORLANDO, Fla. — While
+------------------------------------------------------------
+
+Completion 92
+Prompt:  by attacking the rapidly dividing cells it finds
+Generated:  in the body,... An ongoing series highlighting complementary therapies, adapted from The Complete Guide to Complementary... Clear and precise Mohs surgery provides a tissue-sparing approach to skin cancer surgery. By Eleanor May. By Eleanor Mayfield Michele Kelsey... Chemical
+------------------------------------------------------------
+
+Completion 93
+Prompt:  noted Brian Lynch, senior director of business
+Generated:  and industry development for the Grocery Manufacturers Association, Washington, who also participated in the U Connect Live session. In an April letter posted on www.rapidrecallexchange.org, Kroger asked all of its suppliers to subscribe to the exchange by July
+------------------------------------------------------------
+
+Completion 94
+Prompt:  6 inches off the floor on approved
+Generated:  shelving units or dunnage racks. Milk crates, soda crates, or bread racks are not suitable for food to Harvard now. A food storage. News of the Week Barrie Spring Studio Tour April 27th & 28th 10:
+------------------------------------------------------------
+
+Completion 95
+Prompt:  Kick Cancer By Diana Price College kids and
+Generated:  cancer—not two topics most of us would love to use it in classroom presentations, from the BioVisions site, if that is acceptable." I sat here, for two months, waiting for that to happen, anything to happen, and it didnt.
+------------------------------------------------------------
+
+Completion 96
+Prompt:  Cancers For Immediate Release May 14
+Generated: , 2013 UCSF Launches Social Networking Site for Patients and Families... Genomic Test May Help Guide Prostate Cancer Treatment The Oncotype DX® Prostate Cancer Test strongly predicts aggressiveness of disease. Statins Linked to Lower Risk of
+------------------------------------------------------------
+
+Completion 97
+Prompt:  Price Studios this weekend to check out works
+Generated:  I have created over the last year, as well as find some neat works from my artistic past in tje awesome sales bins created just for this weekend. You will also be able to see the upcycled creations of Lisa Brunetta. From popcan
+------------------------------------------------------------
+
+Completion 98
+Prompt:  could find it... but he cant tell
+Generated:  us where... and he didnt share it with anyone... and its subsequently disappeared from the Internet... But that simply isnt what Ive been told. Maybe this was all a silly Dembski mistake, blown out of proportion due to his decision to remain silent
+------------------------------------------------------------
+
+Completion 99
+Prompt:  been using that animation in my paid presentations
+Generated: . I wont use it again. I really do like 'Inner Life', though, and would love to use it in classroom presentations, from the BioVisions site, if that is acceptable." I sat here, for two months, waiting for that
+------------------------------------------------------------
+
+Completion 100
+Prompt:  silent... But what if we find more
+Generated:  videos of more DI fellows, presenting this animation? *shrug* If youve set yourself on fire, do not run, DI. If youve done it, better admit it to Harvard now, apologize, and move on. A novel two-step immun
+------------------------------------------------------------
+

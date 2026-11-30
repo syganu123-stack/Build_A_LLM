@@ -1,0 +1,4 @@
+Prompt: The sky is
+Status: Generation not possible
+Missing token IDs: [17307]
+Reason: Tokens absent from trained vocabulary.
